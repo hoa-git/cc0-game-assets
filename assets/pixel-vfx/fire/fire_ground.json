@@ -1,0 +1,100 @@
+{
+ "frames": [
+  {
+   "filename": "fire_ground_00",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 64,
+    "h": 64
+   },
+   "duration": 83
+  },
+  {
+   "filename": "fire_ground_01",
+   "frame": {
+    "x": 64,
+    "y": 0,
+    "w": 64,
+    "h": 64
+   },
+   "duration": 83
+  },
+  {
+   "filename": "fire_ground_02",
+   "frame": {
+    "x": 128,
+    "y": 0,
+    "w": 64,
+    "h": 64
+   },
+   "duration": 83
+  },
+  {
+   "filename": "fire_ground_03",
+   "frame": {
+    "x": 192,
+    "y": 0,
+    "w": 64,
+    "h": 64
+   },
+   "duration": 83
+  },
+  {
+   "filename": "fire_ground_04",
+   "frame": {
+    "x": 256,
+    "y": 0,
+    "w": 64,
+    "h": 64
+   },
+   "duration": 83
+  },
+  {
+   "filename": "fire_ground_05",
+   "frame": {
+    "x": 320,
+    "y": 0,
+    "w": 64,
+    "h": 64
+   },
+   "duration": 83
+  },
+  {
+   "filename": "fire_ground_06",
+   "frame": {
+    "x": 384,
+    "y": 0,
+    "w": 64,
+    "h": 64
+   },
+   "duration": 83
+  },
+  {
+   "filename": "fire_ground_07",
+   "frame": {
+    "x": 448,
+    "y": 0,
+    "w": 64,
+    "h": 64
+   },
+   "duration": 83
+  }
+ ],
+ "meta": {
+  "app": "HoaKit Pixel VFX",
+  "image": "fire_ground.png",
+  "size": {
+   "w": 512,
+   "h": 64
+  },
+  "frame_width": 64,
+  "frame_height": 64,
+  "frame_count": 8,
+  "fps": 12,
+  "loop": true,
+  "family": "fire",
+  "description": "burning ground patch: a row of low flames",
+  "license": "CC0-1.0"
+ }
+}

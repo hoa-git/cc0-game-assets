@@ -1,0 +1,100 @@
+{
+ "frames": [
+  {
+   "filename": "coin_collect_00",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 32,
+    "h": 32
+   },
+   "duration": 67
+  },
+  {
+   "filename": "coin_collect_01",
+   "frame": {
+    "x": 32,
+    "y": 0,
+    "w": 32,
+    "h": 32
+   },
+   "duration": 67
+  },
+  {
+   "filename": "coin_collect_02",
+   "frame": {
+    "x": 64,
+    "y": 0,
+    "w": 32,
+    "h": 32
+   },
+   "duration": 67
+  },
+  {
+   "filename": "coin_collect_03",
+   "frame": {
+    "x": 96,
+    "y": 0,
+    "w": 32,
+    "h": 32
+   },
+   "duration": 67
+  },
+  {
+   "filename": "coin_collect_04",
+   "frame": {
+    "x": 128,
+    "y": 0,
+    "w": 32,
+    "h": 32
+   },
+   "duration": 67
+  },
+  {
+   "filename": "coin_collect_05",
+   "frame": {
+    "x": 160,
+    "y": 0,
+    "w": 32,
+    "h": 32
+   },
+   "duration": 67
+  },
+  {
+   "filename": "coin_collect_06",
+   "frame": {
+    "x": 192,
+    "y": 0,
+    "w": 32,
+    "h": 32
+   },
+   "duration": 67
+  },
+  {
+   "filename": "coin_collect_07",
+   "frame": {
+    "x": 224,
+    "y": 0,
+    "w": 32,
+    "h": 32
+   },
+   "duration": 67
+  }
+ ],
+ "meta": {
+  "app": "HoaKit Pixel VFX",
+  "image": "coin_collect.png",
+  "size": {
+   "w": 256,
+   "h": 32
+  },
+  "frame_width": 32,
+  "frame_height": 32,
+  "frame_count": 8,
+  "fps": 15,
+  "loop": false,
+  "family": "pickups",
+  "description": "coin pickup: gold ring pops with sparkles",
+  "license": "CC0-1.0"
+ }
+}

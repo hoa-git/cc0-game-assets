@@ -1,0 +1,90 @@
+{
+ "frames": [
+  {
+   "filename": "muzzle_energy_00",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 32,
+    "h": 32
+   },
+   "duration": 50
+  },
+  {
+   "filename": "muzzle_energy_01",
+   "frame": {
+    "x": 32,
+    "y": 0,
+    "w": 32,
+    "h": 32
+   },
+   "duration": 50
+  },
+  {
+   "filename": "muzzle_energy_02",
+   "frame": {
+    "x": 64,
+    "y": 0,
+    "w": 32,
+    "h": 32
+   },
+   "duration": 50
+  },
+  {
+   "filename": "muzzle_energy_03",
+   "frame": {
+    "x": 96,
+    "y": 0,
+    "w": 32,
+    "h": 32
+   },
+   "duration": 50
+  },
+  {
+   "filename": "muzzle_energy_04",
+   "frame": {
+    "x": 128,
+    "y": 0,
+    "w": 32,
+    "h": 32
+   },
+   "duration": 50
+  },
+  {
+   "filename": "muzzle_energy_05",
+   "frame": {
+    "x": 160,
+    "y": 0,
+    "w": 32,
+    "h": 32
+   },
+   "duration": 50
+  },
+  {
+   "filename": "muzzle_energy_06",
+   "frame": {
+    "x": 192,
+    "y": 0,
+    "w": 32,
+    "h": 32
+   },
+   "duration": 50
+  }
+ ],
+ "meta": {
+  "app": "HoaKit Pixel VFX",
+  "image": "muzzle_energy.png",
+  "size": {
+   "w": 224,
+   "h": 32
+  },
+  "frame_width": 32,
+  "frame_height": 32,
+  "frame_count": 7,
+  "fps": 20,
+  "loop": false,
+  "family": "muzzle",
+  "description": "energy weapon discharge: rings and a cyan flash",
+  "license": "CC0-1.0"
+ }
+}

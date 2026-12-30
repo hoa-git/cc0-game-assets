@@ -1,0 +1,90 @@
+{
+ "frames": [
+  {
+   "filename": "dust_land_00",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 32,
+    "h": 32
+   },
+   "duration": 83
+  },
+  {
+   "filename": "dust_land_01",
+   "frame": {
+    "x": 32,
+    "y": 0,
+    "w": 32,
+    "h": 32
+   },
+   "duration": 83
+  },
+  {
+   "filename": "dust_land_02",
+   "frame": {
+    "x": 64,
+    "y": 0,
+    "w": 32,
+    "h": 32
+   },
+   "duration": 83
+  },
+  {
+   "filename": "dust_land_03",
+   "frame": {
+    "x": 96,
+    "y": 0,
+    "w": 32,
+    "h": 32
+   },
+   "duration": 83
+  },
+  {
+   "filename": "dust_land_04",
+   "frame": {
+    "x": 128,
+    "y": 0,
+    "w": 32,
+    "h": 32
+   },
+   "duration": 83
+  },
+  {
+   "filename": "dust_land_05",
+   "frame": {
+    "x": 160,
+    "y": 0,
+    "w": 32,
+    "h": 32
+   },
+   "duration": 83
+  },
+  {
+   "filename": "dust_land_06",
+   "frame": {
+    "x": 192,
+    "y": 0,
+    "w": 32,
+    "h": 32
+   },
+   "duration": 83
+  }
+ ],
+ "meta": {
+  "app": "HoaKit Pixel VFX",
+  "image": "dust_land.png",
+  "size": {
+   "w": 224,
+   "h": 32
+  },
+  "frame_width": 32,
+  "frame_height": 32,
+  "frame_count": 7,
+  "fps": 12,
+  "loop": false,
+  "family": "smoke",
+  "description": "landing dust: puffs pushed out to both sides",
+  "license": "CC0-1.0"
+ }
+}

@@ -1,0 +1,100 @@
+{
+ "frames": [
+  {
+   "filename": "dust_jump_00",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 32,
+    "h": 32
+   },
+   "duration": 83
+  },
+  {
+   "filename": "dust_jump_01",
+   "frame": {
+    "x": 32,
+    "y": 0,
+    "w": 32,
+    "h": 32
+   },
+   "duration": 83
+  },
+  {
+   "filename": "dust_jump_02",
+   "frame": {
+    "x": 64,
+    "y": 0,
+    "w": 32,
+    "h": 32
+   },
+   "duration": 83
+  },
+  {
+   "filename": "dust_jump_03",
+   "frame": {
+    "x": 96,
+    "y": 0,
+    "w": 32,
+    "h": 32
+   },
+   "duration": 83
+  },
+  {
+   "filename": "dust_jump_04",
+   "frame": {
+    "x": 128,
+    "y": 0,
+    "w": 32,
+    "h": 32
+   },
+   "duration": 83
+  },
+  {
+   "filename": "dust_jump_05",
+   "frame": {
+    "x": 160,
+    "y": 0,
+    "w": 32,
+    "h": 32
+   },
+   "duration": 83
+  },
+  {
+   "filename": "dust_jump_06",
+   "frame": {
+    "x": 192,
+    "y": 0,
+    "w": 32,
+    "h": 32
+   },
+   "duration": 83
+  },
+  {
+   "filename": "dust_jump_07",
+   "frame": {
+    "x": 224,
+    "y": 0,
+    "w": 32,
+    "h": 32
+   },
+   "duration": 83
+  }
+ ],
+ "meta": {
+  "app": "HoaKit Pixel VFX",
+  "image": "dust_jump.png",
+  "size": {
+   "w": 256,
+   "h": 32
+  },
+  "frame_width": 32,
+  "frame_height": 32,
+  "frame_count": 8,
+  "fps": 12,
+  "loop": false,
+  "family": "smoke",
+  "description": "jump take-off dust that pops up and drifts",
+  "license": "CC0-1.0"
+ }
+}

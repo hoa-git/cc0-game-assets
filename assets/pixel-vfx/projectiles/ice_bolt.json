@@ -1,0 +1,80 @@
+{
+ "frames": [
+  {
+   "filename": "ice_bolt_00",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 48,
+    "h": 48
+   },
+   "duration": 83
+  },
+  {
+   "filename": "ice_bolt_01",
+   "frame": {
+    "x": 48,
+    "y": 0,
+    "w": 48,
+    "h": 48
+   },
+   "duration": 83
+  },
+  {
+   "filename": "ice_bolt_02",
+   "frame": {
+    "x": 96,
+    "y": 0,
+    "w": 48,
+    "h": 48
+   },
+   "duration": 83
+  },
+  {
+   "filename": "ice_bolt_03",
+   "frame": {
+    "x": 144,
+    "y": 0,
+    "w": 48,
+    "h": 48
+   },
+   "duration": 83
+  },
+  {
+   "filename": "ice_bolt_04",
+   "frame": {
+    "x": 192,
+    "y": 0,
+    "w": 48,
+    "h": 48
+   },
+   "duration": 83
+  },
+  {
+   "filename": "ice_bolt_05",
+   "frame": {
+    "x": 240,
+    "y": 0,
+    "w": 48,
+    "h": 48
+   },
+   "duration": 83
+  }
+ ],
+ "meta": {
+  "app": "HoaKit Pixel VFX",
+  "image": "ice_bolt.png",
+  "size": {
+   "w": 288,
+   "h": 48
+  },
+  "frame_width": 48,
+  "frame_height": 48,
+  "frame_count": 6,
+  "fps": 12,
+  "loop": true,
+  "family": "projectiles",
+  "description": "ice shard bolt trailing frost, loops",
+  "license": "CC0-1.0"
+ }
+}

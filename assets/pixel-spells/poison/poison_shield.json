@@ -1,0 +1,100 @@
+{
+ "frames": [
+  {
+   "filename": "poison_shield_00",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 48,
+    "h": 48
+   },
+   "duration": 100
+  },
+  {
+   "filename": "poison_shield_01",
+   "frame": {
+    "x": 48,
+    "y": 0,
+    "w": 48,
+    "h": 48
+   },
+   "duration": 100
+  },
+  {
+   "filename": "poison_shield_02",
+   "frame": {
+    "x": 96,
+    "y": 0,
+    "w": 48,
+    "h": 48
+   },
+   "duration": 100
+  },
+  {
+   "filename": "poison_shield_03",
+   "frame": {
+    "x": 144,
+    "y": 0,
+    "w": 48,
+    "h": 48
+   },
+   "duration": 100
+  },
+  {
+   "filename": "poison_shield_04",
+   "frame": {
+    "x": 192,
+    "y": 0,
+    "w": 48,
+    "h": 48
+   },
+   "duration": 100
+  },
+  {
+   "filename": "poison_shield_05",
+   "frame": {
+    "x": 240,
+    "y": 0,
+    "w": 48,
+    "h": 48
+   },
+   "duration": 100
+  },
+  {
+   "filename": "poison_shield_06",
+   "frame": {
+    "x": 288,
+    "y": 0,
+    "w": 48,
+    "h": 48
+   },
+   "duration": 100
+  },
+  {
+   "filename": "poison_shield_07",
+   "frame": {
+    "x": 336,
+    "y": 0,
+    "w": 48,
+    "h": 48
+   },
+   "duration": 100
+  }
+ ],
+ "meta": {
+  "app": "HoaKit Pixel Spell VFX",
+  "image": "poison_shield.png",
+  "size": {
+   "w": 384,
+   "h": 48
+  },
+  "frame_width": 48,
+  "frame_height": 48,
+  "frame_count": 8,
+  "fps": 10,
+  "loop": true,
+  "family": "poison",
+  "description": "poison shield: a protective bubble with a moving shimmer, loops",
+  "license": "CC0-1.0"
+ }
+}

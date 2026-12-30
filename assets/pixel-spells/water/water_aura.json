@@ -1,0 +1,100 @@
+{
+ "frames": [
+  {
+   "filename": "water_aura_00",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 48,
+    "h": 48
+   },
+   "duration": 100
+  },
+  {
+   "filename": "water_aura_01",
+   "frame": {
+    "x": 48,
+    "y": 0,
+    "w": 48,
+    "h": 48
+   },
+   "duration": 100
+  },
+  {
+   "filename": "water_aura_02",
+   "frame": {
+    "x": 96,
+    "y": 0,
+    "w": 48,
+    "h": 48
+   },
+   "duration": 100
+  },
+  {
+   "filename": "water_aura_03",
+   "frame": {
+    "x": 144,
+    "y": 0,
+    "w": 48,
+    "h": 48
+   },
+   "duration": 100
+  },
+  {
+   "filename": "water_aura_04",
+   "frame": {
+    "x": 192,
+    "y": 0,
+    "w": 48,
+    "h": 48
+   },
+   "duration": 100
+  },
+  {
+   "filename": "water_aura_05",
+   "frame": {
+    "x": 240,
+    "y": 0,
+    "w": 48,
+    "h": 48
+   },
+   "duration": 100
+  },
+  {
+   "filename": "water_aura_06",
+   "frame": {
+    "x": 288,
+    "y": 0,
+    "w": 48,
+    "h": 48
+   },
+   "duration": 100
+  },
+  {
+   "filename": "water_aura_07",
+   "frame": {
+    "x": 336,
+    "y": 0,
+    "w": 48,
+    "h": 48
+   },
+   "duration": 100
+  }
+ ],
+ "meta": {
+  "app": "HoaKit Pixel Spell VFX",
+  "image": "water_aura.png",
+  "size": {
+   "w": 384,
+   "h": 48
+  },
+  "frame_width": 48,
+  "frame_height": 48,
+  "frame_count": 8,
+  "fps": 10,
+  "loop": true,
+  "family": "water",
+  "description": "water aura: a ring on the floor with particles drifting around the caster, loops",
+  "license": "CC0-1.0"
+ }
+}

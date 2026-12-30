@@ -1,0 +1,100 @@
+{
+ "frames": [
+  {
+   "filename": "shadow_sigil_00",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 64,
+    "h": 64
+   },
+   "duration": 100
+  },
+  {
+   "filename": "shadow_sigil_01",
+   "frame": {
+    "x": 64,
+    "y": 0,
+    "w": 64,
+    "h": 64
+   },
+   "duration": 100
+  },
+  {
+   "filename": "shadow_sigil_02",
+   "frame": {
+    "x": 128,
+    "y": 0,
+    "w": 64,
+    "h": 64
+   },
+   "duration": 100
+  },
+  {
+   "filename": "shadow_sigil_03",
+   "frame": {
+    "x": 192,
+    "y": 0,
+    "w": 64,
+    "h": 64
+   },
+   "duration": 100
+  },
+  {
+   "filename": "shadow_sigil_04",
+   "frame": {
+    "x": 256,
+    "y": 0,
+    "w": 64,
+    "h": 64
+   },
+   "duration": 100
+  },
+  {
+   "filename": "shadow_sigil_05",
+   "frame": {
+    "x": 320,
+    "y": 0,
+    "w": 64,
+    "h": 64
+   },
+   "duration": 100
+  },
+  {
+   "filename": "shadow_sigil_06",
+   "frame": {
+    "x": 384,
+    "y": 0,
+    "w": 64,
+    "h": 64
+   },
+   "duration": 100
+  },
+  {
+   "filename": "shadow_sigil_07",
+   "frame": {
+    "x": 448,
+    "y": 0,
+    "w": 64,
+    "h": 64
+   },
+   "duration": 100
+  }
+ ],
+ "meta": {
+  "app": "HoaKit Pixel Spell VFX",
+  "image": "shadow_sigil.png",
+  "size": {
+   "w": 512,
+   "h": 64
+  },
+  "frame_width": 64,
+  "frame_height": 64,
+  "frame_count": 8,
+  "fps": 10,
+  "loop": true,
+  "family": "shadow",
+  "description": "shadow sigil: a spinning magic circle on the floor, loops",
+  "license": "CC0-1.0"
+ }
+}

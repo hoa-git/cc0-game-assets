@@ -1,0 +1,80 @@
+{
+ "frames": [
+  {
+   "filename": "bullet_tracer_00",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 64,
+    "h": 64
+   },
+   "duration": 50
+  },
+  {
+   "filename": "bullet_tracer_01",
+   "frame": {
+    "x": 64,
+    "y": 0,
+    "w": 64,
+    "h": 64
+   },
+   "duration": 50
+  },
+  {
+   "filename": "bullet_tracer_02",
+   "frame": {
+    "x": 128,
+    "y": 0,
+    "w": 64,
+    "h": 64
+   },
+   "duration": 50
+  },
+  {
+   "filename": "bullet_tracer_03",
+   "frame": {
+    "x": 192,
+    "y": 0,
+    "w": 64,
+    "h": 64
+   },
+   "duration": 50
+  },
+  {
+   "filename": "bullet_tracer_04",
+   "frame": {
+    "x": 256,
+    "y": 0,
+    "w": 64,
+    "h": 64
+   },
+   "duration": 50
+  },
+  {
+   "filename": "bullet_tracer_05",
+   "frame": {
+    "x": 320,
+    "y": 0,
+    "w": 64,
+    "h": 64
+   },
+   "duration": 50
+  }
+ ],
+ "meta": {
+  "app": "HoaKit Pixel VFX",
+  "image": "bullet_tracer.png",
+  "size": {
+   "w": 384,
+   "h": 64
+  },
+  "frame_width": 64,
+  "frame_height": 64,
+  "frame_count": 6,
+  "fps": 20,
+  "loop": false,
+  "family": "projectiles",
+  "description": "bullet tracer streak zipping across",
+  "license": "CC0-1.0"
+ }
+}

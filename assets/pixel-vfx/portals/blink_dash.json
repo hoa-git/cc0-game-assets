@@ -1,0 +1,90 @@
+{
+ "frames": [
+  {
+   "filename": "blink_dash_00",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 32,
+    "h": 32
+   },
+   "duration": 67
+  },
+  {
+   "filename": "blink_dash_01",
+   "frame": {
+    "x": 32,
+    "y": 0,
+    "w": 32,
+    "h": 32
+   },
+   "duration": 67
+  },
+  {
+   "filename": "blink_dash_02",
+   "frame": {
+    "x": 64,
+    "y": 0,
+    "w": 32,
+    "h": 32
+   },
+   "duration": 67
+  },
+  {
+   "filename": "blink_dash_03",
+   "frame": {
+    "x": 96,
+    "y": 0,
+    "w": 32,
+    "h": 32
+   },
+   "duration": 67
+  },
+  {
+   "filename": "blink_dash_04",
+   "frame": {
+    "x": 128,
+    "y": 0,
+    "w": 32,
+    "h": 32
+   },
+   "duration": 67
+  },
+  {
+   "filename": "blink_dash_05",
+   "frame": {
+    "x": 160,
+    "y": 0,
+    "w": 32,
+    "h": 32
+   },
+   "duration": 67
+  },
+  {
+   "filename": "blink_dash_06",
+   "frame": {
+    "x": 192,
+    "y": 0,
+    "w": 32,
+    "h": 32
+   },
+   "duration": 67
+  }
+ ],
+ "meta": {
+  "app": "HoaKit Pixel VFX",
+  "image": "blink_dash.png",
+  "size": {
+   "w": 224,
+   "h": 32
+  },
+  "frame_width": 32,
+  "frame_height": 32,
+  "frame_count": 7,
+  "fps": 15,
+  "loop": false,
+  "family": "portals",
+  "description": "blink: quick vertical flash with speed lines",
+  "license": "CC0-1.0"
+ }
+}

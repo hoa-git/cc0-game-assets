@@ -1,0 +1,80 @@
+{
+ "frames": [
+  {
+   "filename": "hit_flash_00",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 32,
+    "h": 32
+   },
+   "duration": 67
+  },
+  {
+   "filename": "hit_flash_01",
+   "frame": {
+    "x": 32,
+    "y": 0,
+    "w": 32,
+    "h": 32
+   },
+   "duration": 67
+  },
+  {
+   "filename": "hit_flash_02",
+   "frame": {
+    "x": 64,
+    "y": 0,
+    "w": 32,
+    "h": 32
+   },
+   "duration": 67
+  },
+  {
+   "filename": "hit_flash_03",
+   "frame": {
+    "x": 96,
+    "y": 0,
+    "w": 32,
+    "h": 32
+   },
+   "duration": 67
+  },
+  {
+   "filename": "hit_flash_04",
+   "frame": {
+    "x": 128,
+    "y": 0,
+    "w": 32,
+    "h": 32
+   },
+   "duration": 67
+  },
+  {
+   "filename": "hit_flash_05",
+   "frame": {
+    "x": 160,
+    "y": 0,
+    "w": 32,
+    "h": 32
+   },
+   "duration": 67
+  }
+ ],
+ "meta": {
+  "app": "HoaKit Pixel VFX",
+  "image": "hit_flash.png",
+  "size": {
+   "w": 192,
+   "h": 32
+  },
+  "frame_width": 32,
+  "frame_height": 32,
+  "frame_count": 6,
+  "fps": 15,
+  "loop": false,
+  "family": "impacts",
+  "description": "round hit flash with an expanding ring",
+  "license": "CC0-1.0"
+ }
+}

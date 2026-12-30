@@ -1,0 +1,11 @@
+{
+  "name": "hoakit-assets",
+  "owner": { "name": "HoaKit", "url": "https://hoakit.dev" },
+  "plugins": [
+    {
+      "name": "cc0-game-assets",
+      "source": "./",
+      "description": "1,448 free CC0 game assets an agent can search and copy into a game."
+    }
+  ]
+}

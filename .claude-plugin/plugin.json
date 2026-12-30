@@ -1,0 +1,10 @@
+{
+  "name": "cc0-game-assets",
+  "description": "1,448 free CC0 game assets an agent can search and copy into a game: sounds, textures, pixel effects, icons, UI, button prompts, backgrounds, PS1 style models and monsters.",
+  "version": "1.0.0",
+  "author": { "name": "HoaKit", "url": "https://hoakit.dev" },
+  "homepage": "https://hoa-git.github.io/cc0-game-assets/",
+  "repository": "https://github.com/hoa-git/cc0-game-assets",
+  "license": "CC0-1.0",
+  "keywords": ["game-assets", "cc0", "gamedev", "sound-effects", "textures", "pixel-art", "vfx", "psx"]
+}
