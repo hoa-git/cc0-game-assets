@@ -2,7 +2,7 @@
 
 ![Explosions, spells, monsters, props and items from this repo](docs/preview.gif)
 
-**1,448 free game assets with one searchable catalog**: sounds, textures, pixel effects, icons, UI, button prompts, parallax
+**1,450 free game assets with one searchable catalog**: sounds, textures, pixel effects, icons, UI, button prompts, parallax
 backgrounds, PS1 style props and two rigged monsters. All CC0: commercial games are fine, no credit needed.
 
 **[Look and listen in the browser](https://hoa-git.github.io/cc0-game-assets/)** · [catalog.json](skills/cc0-game-assets/catalog.json) · [the skill](skills/cc0-game-assets/SKILL.md)
@@ -57,7 +57,7 @@ new Audio("https://cdn.jsdelivr.net/gh/hoa-git/cc0-game-assets@main/assets/retro
 | [Pixel VFX Pack](assets/pixel-vfx) | 78 | effect | [128](https://hoakit.itch.io/pixel-vfx-pack) |
 | [Pixel Spell VFX](assets/pixel-spells) | 60 | effect | [100](https://hoakit.itch.io/pixel-spell-vfx) |
 | [Low Poly PSX Props Pack](assets/psx-props) | 103 | model | [176](https://hoakit.itch.io/low-poly-psx-props-pack) |
-| [PSX Horror Props Pack](assets/psx-horror-props) | 37 | model | [133](https://hoakit.itch.io/psx-horror-props-pack) |
+| [PSX Horror Props Pack](assets/psx-horror-props) | 39 | model | [137](https://hoakit.itch.io/psx-horror-props-pack) |
 | [PSX Horror Monsters Pack](assets/psx-horror-monsters) | 2 | model | [8](https://hoakit.itch.io/psx-horror-monsters-pack) |
 | [Pixel Parallax Backgrounds](assets/parallax-backgrounds) | 9 | background | [72](https://hoakit.itch.io/pixel-parallax-backgrounds) |
 | [Pixel UI Kit](assets/pixel-ui) | 3 | ui-kit | [10](https://hoakit.itch.io/pixel-ui-kit) |
@@ -73,7 +73,7 @@ filter to nearest.
 
 ## The full packs
 
-**[HoaKit Complete](https://hoakit.itch.io/hoakit-complete)** is all 16 full packs in one purchase (4,910 assets), plus every pack released later.
+**[HoaKit Complete](https://hoakit.itch.io/hoakit-complete)** is all 16 full packs in one purchase (4,914 assets), plus every pack released later.
 
 This repo is the free part of the [HoaKit packs on itch.io](https://hoakit.itch.io). The full packs have more of each kind, larger sizes and
 other formats (WAV, FBX, OBJ, normal maps), also CC0. The last column of the table links to them. You do not need them to use anything here.

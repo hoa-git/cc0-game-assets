@@ -102,8 +102,8 @@
    "pack": "psx-horror-props",
    "title": "PSX Horror Props Pack",
    "kind": "model",
-   "free": 37,
-   "full": 133,
+   "free": 39,
+   "full": 137,
    "url": "https://hoakit.itch.io/psx-horror-props-pack"
   },
   {
@@ -1532,6 +1532,8 @@
 {"name":"hospital_bed","kind":"model","text":"hospital bed, hospital, horror, ps1","files":["assets/psx-horror-props/hospital_bed.glb","assets/psx-horror-props/hospital_bed.jpg"],"pack":"psx-horror-props","triangles":412,"size_m":[0.95,2.087,1.066]},
 {"name":"wheelchair","kind":"model","text":"wheelchair, hospital, horror, ps1","files":["assets/psx-horror-props/wheelchair.glb","assets/psx-horror-props/wheelchair.jpg"],"pack":"psx-horror-props","triangles":608,"size_m":[0.63,0.994,0.963]},
 {"name":"iv_stand","kind":"model","text":"iv stand, hospital, horror, ps1","files":["assets/psx-horror-props/iv_stand.glb","assets/psx-horror-props/iv_stand.jpg"],"pack":"psx-horror-props","triangles":332,"size_m":[0.53,0.547,1.858]},
+{"name":"iv_stand_empty","kind":"model","text":"iv stand empty, hospital, horror, ps1","files":["assets/psx-horror-props/iv_stand_empty.glb","assets/psx-horror-props/iv_stand_empty.jpg"],"pack":"psx-horror-props","triangles":423,"size_m":[0.53,0.644,1.858]},
+{"name":"morgue_drawers_open","kind":"model","text":"morgue drawers open, hospital, horror, ps1","files":["assets/psx-horror-props/morgue_drawers_open.glb","assets/psx-horror-props/morgue_drawers_open.jpg"],"pack":"psx-horror-props","triangles":658,"size_m":[1.868,3.881,2.06]},
 {"name":"privacy_screen","kind":"model","text":"privacy screen, hospital, horror, ps1","files":["assets/psx-horror-props/privacy_screen.glb","assets/psx-horror-props/privacy_screen.jpg"],"pack":"psx-horror-props","triangles":420,"size_m":[2.192,0.48,1.7]},
 {"name":"cell_bed","kind":"model","text":"cell bed, asylum, horror, ps1","files":["assets/psx-horror-props/cell_bed.glb","assets/psx-horror-props/cell_bed.jpg"],"pack":"psx-horror-props","triangles":324,"size_m":[0.836,1.942,0.768]},
 {"name":"filing_cabinet","kind":"model","text":"filing cabinet, asylum, horror, ps1","files":["assets/psx-horror-props/filing_cabinet.glb","assets/psx-horror-props/filing_cabinet.jpg"],"pack":"psx-horror-props","triangles":116,"size_m":[0.46,0.65,1.32]},

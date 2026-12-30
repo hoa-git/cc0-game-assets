@@ -1,6 +1,6 @@
 ---
 name: cc0-game-assets
-description: Find and add free CC0 game assets to a project from a catalog of 1,448 files with facts - sound effects (UI, retro 8-bit, horror), seamless textures, pixel art explosions and spells, icons, UI themes, keyboard and gamepad button prompts, parallax backgrounds, low poly PS1 style models and rigged monsters. Use when a game or app needs a sound, sprite, texture, icon, effect, model or background, when placeholder art should become real art, or when the user asks for free or CC0 assets. Works for Godot, Unity, Unreal, three.js, Phaser and plain web pages. Not for drawing or generating new art.
+description: Find and add free CC0 game assets to a project from a catalog of 1,450 files with facts - sound effects (UI, retro 8-bit, horror), seamless textures, pixel art explosions and spells, icons, UI themes, keyboard and gamepad button prompts, parallax backgrounds, low poly PS1 style models and rigged monsters. Use when a game or app needs a sound, sprite, texture, icon, effect, model or background, when placeholder art should become real art, or when the user asks for free or CC0 assets. Works for Godot, Unity, Unreal, three.js, Phaser and plain web pages. Not for drawing or generating new art.
 ---
 
 # CC0 game assets
