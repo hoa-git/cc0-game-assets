@@ -73,6 +73,8 @@ filter to nearest.
 
 ## The full packs
 
+**[HoaKit Complete](https://hoakit.itch.io/hoakit-complete)** is all 16 full packs in one purchase (4,910 assets), plus every pack released later.
+
 This repo is the free part of the [HoaKit packs on itch.io](https://hoakit.itch.io). The full packs have more of each kind, larger sizes and
 other formats (WAV, FBX, OBJ, normal maps), also CC0. The last column of the table links to them. You do not need them to use anything here.
 
